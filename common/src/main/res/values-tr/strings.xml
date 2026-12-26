@@ -348,8 +348,8 @@
     <string name="settings_music_buffer_wireless">Müzik arabelleği (kablosuz CarPlay)</string>
     <string name="settings_music_buffer_wired">Müzik arabelleği (USB kablosu)</string>
     <string name="s_60_fps_smoother_motion">60 fps · daha akıcı hareket</string>
-    <string name="s_60_lightest_load" formatted="false">%%60 · en hafif yük</string>
-    <string name="s_80_lighter_load" formatted="false">%%80 · daha hafif yük</string>
+    <string name="s_60_lightest_load" formatted="false">%60 · en hafif yük</string>
+    <string name="s_80_lighter_load" formatted="false">%80 · daha hafif yük</string>
     <string name="safe_area">Güvenli alan</string>
     <string name="safe_area_waiting_for_activity_size">Güvenli alan: pencere boyutu bekleniyor</string>
     <string name="save">Kaydet</string>
@@ -506,7 +506,7 @@
     <string name="turn_card_overlay_medium">Orta</string>
     <string name="turn_card_overlay_large">Büyük</string>
     <string name="reset_turn_card_overlay">Özel dönüş kartı konumunu sıfırla</string>
-    <string name="turn_card_overlay_note">DiPlay bu kartı harita üzerine çizer. %%2 adımlarla taşıyın. iOS cam kartı tek başına taşınamaz. Değişiklikler yeniden bağlanmadan uygulanır. Özel kart hem dönüşlerde hem de düz gidişlerde açık kalır.</string>
+    <string name="turn_card_overlay_note">DiPlay bu kartı harita üzerine çizer. %2 adımlarla taşıyın. iOS cam kartı tek başına taşınamaz. Değişiklikler yeniden bağlanmadan uygulanır. Özel kart hem dönüşlerde hem de düz gidişlerde açık kalır.</string>
     <string name="turn_card_now">Şimdi</string>
     <string name="turn_card_distance_m">%1$d m</string>
     <string name="turn_card_distance_km">%1$.1f km</string>
@@ -520,7 +520,7 @@
     <string name="cluster_small_window_marker_description">Küçük navigasyon penceresi için ayrı bir araç imleci konumu tutar (varsayılan: merkezin sağı). Değişiklikler Şimdi yeniden bağlan işleminden sonra geçerli olur. Otomatik modda küçük ve tam ekran navigasyon arasında geçiş yapmak CarPlay\'i yeniden bağlar.</string>
     <string name="cluster_small_window_horizontal">Küçük pencere imleci · sol/sağ</string>
     <string name="cluster_small_window_vertical">Küçük pencere imleci · yukarı/aşağı</string>
-    <string name="cluster_small_window_hint">Varsayılan, merkezin üç adım (%%30) sağıdır. Küçük pencerenin göstergenizde nerede durduğuna göre ayarlayın.</string>
+    <string name="cluster_small_window_hint">Varsayılan, merkezin üç adım (%30) sağıdır. Küçük pencerenin göstergenizde nerede durduğuna göre ayarlayın.</string>
     <string name="cluster_small_window_access_ok">Kullanım Erişimi verildi · ADB direksiyon navigasyon modunu okuyamadığında kullanılır.</string>
     <string name="cluster_small_window_access_missing">Otomatik mod ADB\'yi tercih eder (gösterge haritasını duraklatmakla aynı). ADB onaylanmadıysa, gösterge paneli küçük harita durumunun hala takip edilebilmesi için Kullanım Erişimi verin, ardından yeniden bağlanın.</string>
     <string name="cluster_small_window_grant_access">Kullanım Erişimi Ver</string>

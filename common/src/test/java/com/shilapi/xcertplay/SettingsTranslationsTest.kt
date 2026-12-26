@@ -1,6 +1,7 @@
 package com.shilapi.xcertplay
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Assert.assertNotEquals
 import org.junit.Test
@@ -20,6 +21,18 @@ class SettingsTranslationsTest {
             assertEquals(locale.name, emptySet<String>(), base.keys - translated.keys)
             for ((name, text) in base) {
                 assertEquals("${locale.name}/$name", placeholders(text), placeholders(translated.getValue(name)))
+            }
+        }
+    }
+
+    // Only a text that goes through format() turns %% into one sign. Where English has no %%, the text is
+    // shown as it is, and a doubled sign in a translation reaches the screen.
+    @Test fun noTranslationDoublesAPercentSignEnglishShowsOnce() {
+        val base = strings(File(res, "values"))
+        val locales = res.listFiles { file -> file.name.matches(Regex("values-[a-z]{2}(-r[A-Z]{2})?")) }!!
+        for (locale in locales) {
+            for ((name, text) in strings(locale)) {
+                if ("%%" !in (base[name] ?: continue)) assertFalse("${locale.name}/$name: $text", "%%" in text)
             }
         }
     }
